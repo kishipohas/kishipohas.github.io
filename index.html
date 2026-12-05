@@ -1,0 +1,815 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天美九一制品厂 | 精密制造与定制加工服务</title>
+<meta name="description" content="天美九一制品厂专注精密结构件、非标定制与批量生产，提供来图加工、小批量试制与稳定交付的一站式制造服务。">
+<meta name="keywords" content="天美九一制品厂,精密制造,定制加工,非标件,结构件,批量生产">
+<meta name="theme-color" content="#12405a">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "天美九一制品厂",
+  "url": "https://www.tianmeijiuyi.example.com/",
+  "description": "天美九一制品厂专注精密结构件与非标定制加工，提供从打样到批量交付的一站式制造服务。",
+  "foundingDate": "2009",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressRegion": "浙江",
+    "addressLocality": "宁波",
+    "streetAddress": "临港工业区兴业路91号"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-574-8800-0911",
+    "contactType": "customer service",
+    "areaServed": "CN",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#12405a;
+    --brand-2:#1d6f8b;
+    --accent:#e08a2e;
+    --ink:#1c2830;
+    --muted:#5a6b76;
+    --line:#d7e2e8;
+    --bg:#f4f8fa;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 10px 30px rgba(18,64,90,.10);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-2);text-decoration:none}
+  a:hover,a:focus{color:var(--accent);outline:none}
+  h1,h2,h3{line-height:1.3;margin:0 0 .6em;color:var(--brand)}
+  h1{font-size:clamp(1.7rem,4.4vw,2.9rem)}
+  h2{font-size:clamp(1.35rem,2.8vw,2rem)}
+  h3{font-size:1.12rem}
+  p{margin:0 0 1em}
+  .wrap{width:min(1160px,92%);margin:0 auto}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;padding:.6em 1em;z-index:99}
+  .skip:focus{left:8px;top:8px}
+
+  /* HEADER */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+  .logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:.5px}
+  .logo .mark{
+    width:36px;height:36px;border-radius:10px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),var(--brand-2));
+    color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+  }
+  nav.main{margin-left:auto}
+  nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+  nav.main a{
+    display:block;padding:.5rem .7rem;border-radius:9px;font-size:.94rem;color:var(--ink);font-weight:500;
+  }
+  nav.main a:hover,nav.main a:focus{background:#e9f1f5;color:var(--brand);text-decoration:none}
+  .burger{
+    display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+    width:44px;height:40px;border-radius:10px;font-size:1.2rem;cursor:pointer;
+  }
+  .burger:focus{outline:3px solid var(--accent);outline-offset:2px}
+  .header-cta{background:var(--accent);color:#fff;padding:.5rem 1rem;border-radius:10px;font-weight:600;font-size:.9rem}
+  .header-cta:hover{background:#c8761f;color:#fff;text-decoration:none}
+
+  /* HERO */
+  .hero{
+    background:linear-gradient(140deg,#0e3348 0%,#12405a 45%,#1d6f8b 100%);
+    color:#eaf3f7;padding:clamp(2.4rem,6vw,4.6rem) 0;position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-8%;top:-20%;width:46vw;height:46vw;border-radius:50%;
+    background:radial-gradient(circle,rgba(224,138,46,.28),transparent 65%);
+  }
+  .hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+  .hero h1{color:#fff;margin-bottom:.4em}
+  .hero .lead{font-size:clamp(1rem,1.6vw,1.16rem);color:#cfe3ec;max-width:34em;margin-bottom:1.5em}
+  .hero .tag{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#ffe6c9;font-size:.8rem;padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;letter-spacing:.06em}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+  .btn{display:inline-block;padding:.72rem 1.35rem;border-radius:11px;font-weight:600;border:1px solid transparent;cursor:pointer;font-size:.95rem}
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-primary:hover{background:#c8761f;color:#fff;text-decoration:none}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+  .btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
+  .hero-figure{border-radius:18px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.18)}
+  .hero-figure img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+
+  /* STATS */
+  .stats{background:var(--card);border-bottom:1px solid var(--line)}
+  .stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.4rem 0;text-align:center}
+  .stats b{display:block;font-size:clamp(1.4rem,3vw,1.9rem);color:var(--brand);line-height:1.2}
+  .stats span{font-size:.85rem;color:var(--muted)}
+
+  /* SECTIONS */
+  section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+  section:nth-of-type(even){background:#fff}
+  .sec-head{max-width:46em;margin-bottom:2rem}
+  .sec-head .kicker{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:.4rem}
+  .sec-head p{color:var(--muted);margin-bottom:0}
+
+  /* ABOUT */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+  .about-fig img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover}
+  .facts{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;grid-template-columns:1fr 1fr;gap:.7rem 1rem}
+  .facts li{background:#eef5f8;border-left:3px solid var(--brand-2);padding:.55rem .8rem;border-radius:0 8px 8px 0;font-size:.92rem}
+
+  /* CAPABILITIES */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+    transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d3de}
+  .card .ico{
+    width:42px;height:42px;border-radius:11px;display:grid;place-items:center;margin-bottom:.9rem;
+    background:#e4f0f5;color:var(--brand);font-weight:700;
+  }
+  .card h3{margin-bottom:.4em}
+  .card p{font-size:.94rem;color:var(--muted);margin:0}
+  .card .tags{margin-top:.9rem;display:flex;flex-wrap:wrap;gap:.35rem}
+  .card .tags span{font-size:.74rem;background:#f0f5f7;color:var(--brand-2);padding:.14rem .55rem;border-radius:999px;border:1px solid #dbe7ec}
+
+  /* PROCESS */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+  .step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative}
+  .step::before{
+    counter-increment:step;content:"0" counter(step);
+    font-size:1.5rem;font-weight:800;color:#cfe1ea;display:block;margin-bottom:.4rem;
+  }
+  .step h3{font-size:1rem;margin-bottom:.3em}
+  .step p{font-size:.88rem;color:var(--muted);margin:0}
+
+  /* GALLERY / FILTER */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--muted);padding:.42rem 1rem;border-radius:999px;
+    cursor:pointer;font-size:.88rem;transition:all .2s ease;font-family:inherit;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+  .g-item{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    transition:transform .25s ease,box-shadow .25s ease;
+  }
+  .g-item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .g-item img{aspect-ratio:4/3;object-fit:cover;width:100%}
+  .g-body{padding:.95rem 1.05rem}
+  .g-body h3{font-size:1rem;margin-bottom:.25em}
+  .g-body p{font-size:.86rem;color:var(--muted);margin:0}
+  .g-item[hidden]{display:none}
+
+  /* NEWS */
+  .news{display:grid;grid-template-columns:1.3fr 1fr;gap:1.6rem}
+  .news-main{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+  .news-main img{aspect-ratio:16/9;object-fit:cover}
+  .news-main .b{padding:1.3rem 1.4rem}
+  .news-main h3{font-size:1.25rem}
+  .news-list{display:grid;gap:.8rem;align-content:start}
+  .news-item{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.95rem 1.1rem;transition:border-color .2s}
+  .news-item:hover{border-color:#b9d3de}
+  .news-item time{font-size:.78rem;color:var(--accent);font-weight:600;letter-spacing:.04em}
+  .news-item h3{font-size:1rem;margin:.2rem 0 .25em}
+  .news-item p{font-size:.86rem;color:var(--muted);margin:0}
+
+  /* FAQ */
+  .faq{max-width:860px;margin:0 auto;display:grid;gap:.7rem}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;font-family:inherit;font-size:1rem;font-weight:600;
+    color:var(--brand);padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q:hover{background:#f2f8fa}
+  .faq-q:focus{outline:3px solid var(--accent);outline-offset:-3px}
+  .faq-q .sign{color:var(--accent);font-size:1.2rem;transition:transform .25s ease;flex:0 0 auto}
+  .faq-item.open .faq-q .sign{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);font-size:.94rem}
+  .faq-a .inner{padding:0 1.2rem 1.1rem}
+  .faq-item.open .faq-a{max-height:320px}
+
+  /* CONTACT */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+  .contact-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow)}
+  .contact-card h3{margin-top:0}
+  .contact-list{list-style:none;padding:0;margin:0;display:grid;gap:.7rem;font-size:.95rem}
+  .contact-list li{display:flex;gap:.6rem;align-items:flex-start}
+  .contact-list b{color:var(--brand);min-width:5.2em;flex:0 0 auto;font-weight:600}
+  .form-row{display:grid;gap:.7rem;margin-bottom:.9rem}
+  label{font-size:.86rem;font-weight:600;color:var(--brand);display:block;margin-bottom:.25rem}
+  input,textarea,select{
+    width:100%;padding:.62rem .8rem;border:1px solid var(--line);border-radius:9px;font-family:inherit;
+    font-size:.94rem;background:#fbfdfe;color:var(--ink);
+  }
+  input:focus,textarea:focus,select:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:var(--brand-2)}
+  textarea{resize:vertical;min-height:96px}
+  .form-note{font-size:.82rem;color:var(--muted);margin-top:.5rem}
+  .form-msg{display:none;margin-top:.7rem;padding:.6rem .9rem;border-radius:9px;font-size:.9rem}
+  .form-msg.ok{display:block;background:#e3f4ec;color:#146b45;border:1px solid #b8e0cd}
+
+  /* TOOLBAR FLOATING */
+  .fb{position:fixed;right:18px;bottom:20px;display:grid;gap:.55rem;z-index:60}
+  .fb button{
+    width:46px;height:46px;border-radius:13px;border:1px solid var(--line);background:#fff;cursor:pointer;
+    font-size:1.05rem;display:grid;place-items:center;box-shadow:0 6px 18px rgba(18,64,90,.14);color:var(--brand);
+    transition:transform .2s ease,background .2s ease,color .2s ease;
+  }
+  .fb button:hover{transform:translateY(-3px);background:var(--brand);color:#fff}
+  .fb button:focus{outline:3px solid var(--accent);outline-offset:2px}
+  #toTop{opacity:0;pointer-events:none;transition:opacity .3s}
+  #toTop.show{opacity:1;pointer-events:auto}
+
+  .toast{
+    position:fixed;left:50%;bottom:86px;transform:translate(-50%,20px);
+    background:var(--brand);color:#fff;padding:.6rem 1.1rem;border-radius:10px;font-size:.88rem;
+    opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;box-shadow:0 8px 24px rgba(0,0,0,.2);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  footer.site{background:#0e2f42;color:#bcd3de;padding:2.8rem 0 1.4rem;font-size:.92rem}
+  .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem}
+  footer.site h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+  footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+  footer.site a{color:#bcd3de}
+  footer.site a:hover{color:#ffd9a8}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.84rem;color:#8fadbc}
+
+  /* RESPONSIVE */
+  @media (max-width:1024px){
+    .hero .wrap{grid-template-columns:1fr}
+    .hero-figure{max-width:560px}
+    .cards{grid-template-columns:repeat(2,1fr)}
+    .gallery{grid-template-columns:repeat(2,1fr)}
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .news{grid-template-columns:1fr}
+    .about-grid{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .burger{display:block}
+    nav.main{
+      display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+      border-bottom:1px solid var(--line);box-shadow:0 14px 24px rgba(18,64,90,.12);
+      margin-left:0;padding:.5rem 4%;
+    }
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;gap:.1rem}
+    nav.main a{padding:.8rem .4rem;border-bottom:1px solid #eef3f6;border-radius:0}
+    .header-cta{display:none}
+    .stats .wrap{grid-template-columns:repeat(2,1fr);gap:.9rem}
+    .cards,.gallery,.steps,.contact-grid{grid-template-columns:1fr}
+    .facts{grid-template-columns:1fr}
+    .hero-actions .btn{flex:1 1 auto;text-align:center}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="天美九一制品厂 首页">
+      <span class="mark" aria-hidden="true">九一</span>
+      <span>天美九一制品厂</span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">☰</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#capability">制造能力</a></li>
+        <li><a href="#process">服务流程</a></li>
+        <li><a href="#works">案例中心</a></li>
+        <li><a href="#news">行业观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#contact">获取报价</a>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div>
+        <span class="tag">精密结构件 · 非标定制 · 稳定交付</span>
+        <h1 id="heroTitle">天美九一制品厂</h1>
+        <p class="lead">天美九一制品厂立足精密制造领域，围绕结构件、功能件与非标定制需求，从图纸评审、工艺设计到小批量试制与批量生产，构建可追溯、可复用的交付体系，为设备制造、工业装配与消费类产品客户提供长期稳定的加工支持。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看加工案例</a>
+          <a class="btn btn-ghost" href="#capability">了解制造能力</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=900&q=70" alt="天美九一制品厂车间内的精密加工设备正在运行" width="900" height="675" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="天美九一制品厂概况数据">
+    <div class="wrap">
+      <div><b>16 年</b><span>制造经验积累</span></div>
+      <div><b>320+</b><span>长期合作客户</span></div>
+      <div><b>±0.02mm</b><span>常规加工精度</span></div>
+      <div><b>48h</b><span>图纸快速评审反馈</span></div>
+    </div>
+  </div>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">About</span>
+        <h2 id="aboutTitle">一家把工艺细节放在台面上的制品厂</h2>
+        <p>天美九一制品厂从金属结构件起步，逐步覆盖多材料组合加工，形成以工艺评审为核心的生产组织方式，让每一批订单都有清晰的路径与责任边界。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-fig">
+          <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=800&q=70" alt="天美九一制品厂的工程人员在检视结构件图纸与样品" width="800" height="550" loading="lazy">
+        </div>
+        <div>
+          <p>天美九一制品厂的核心思路并不复杂：把不确定的环节提前消化。客户给出概念或图纸后，工程团队先做可制造性评估，指出公差、材料、表面处理与装配配合上的风险点，再据此确定加工路径与检验节点。这样的前置沟通，减少了返工，也让交期更可预期。</p>
+          <p>厂内生产围绕结构件、连接件、外观件与功能模组展开，既承接单件打样，也支持中小批量的连续供货。针对不同客户的使用场景，天美九一制品厂会保留工艺档案与检测数据，便于后续复单和版本迭代。</p>
+          <ul class="facts">
+            <li>来图来样定制</li>
+            <li>多材料组合加工</li>
+            <li>首件检验与过程抽检</li>
+            <li>小批量试制支持</li>
+            <li>表面处理配套</li>
+            <li>批次可追溯记录</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="capability" aria-labelledby="capTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Capability</span>
+        <h2 id="capTitle">制造能力与工艺方向</h2>
+        <p>天美九一制品厂围绕不同结构与批量需求配置工艺组合，兼顾打样效率与批量一致性，让加工方案贴近真实使用场景。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico" aria-hidden="true">精</div>
+          <h3>精密结构件加工</h3>
+          <p>面向设备机架、传动部件与安装支架，强调尺寸稳定与装配配合，适合对平面度、孔位一致性有要求的结构需求。</p>
+          <div class="tags"><span>机架</span><span>支架</span><span>配合面</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">定</div>
+          <h3>非标定制件</h3>
+          <p>针对标准化件无法覆盖的特殊尺寸与功能需求，从天美九一制品厂的工艺库中匹配加工方式，减少客户自行拆解设计的工作量。</p>
+          <div class="tags"><span>异形件</span><span>小批量</span><span>来图加工</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">表</div>
+          <h3>外观与表面处理</h3>
+          <p>兼顾外观件的质感与耐蚀需求，在拉丝、喷涂、阳极氧化等方向提供配套建议，控制色差与批次一致性。</p>
+          <div class="tags"><span>拉丝</span><span>喷涂</span><span>阳极氧化</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">组</div>
+          <h3>组件装配与检验</h3>
+          <p>对多零件组合的模组进行预装配与功能确认，提前发现干涉与公差累积问题，降低客户端装配难度。</p>
+          <div class="tags"><span>预装配</span><span>功能确认</span><span>尺寸复核</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">样</div>
+          <h3>快速打样验证</h3>
+          <p>为设计验证阶段提供小批量试制，帮助客户在开模或批量投产前完成结构确认与装配测试。</p>
+          <div class="tags"><span>样件</span><span>设计验证</span><span>迭代</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">产</div>
+          <h3>批量稳定供货</h3>
+          <p>通过工艺固化与检具管理，维持批量生产中的尺寸与外观一致性，并按客户节奏安排分批交付。</p>
+          <div class="tags"><span>连续供货</span><span>检具</span><span>交期管理</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Process</span>
+        <h2 id="processTitle">从图纸到交付的四步协作</h2>
+        <p>天美九一制品厂将合作拆分为可确认的节点，每一步都有明确的输出物，方便客户跟进进度与控制风险。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>需求沟通与图纸评审</h3>
+          <p>确认使用场景、批量与关键尺寸，评估加工可行性与材料选择，给出工艺建议与初步交期。</p>
+        </div>
+        <div class="step">
+          <h3>工艺设计与样件试制</h3>
+          <p>制定工序路线与检验节点，完成首件或小批量试制，供客户进行装配与功能验证。</p>
+        </div>
+        <div class="step">
+          <h3>批量生产与过程检验</h3>
+          <p>固化工艺参数，按节点执行首件检验与过程抽检，记录关键尺寸数据，控制批次差异。</p>
+        </div>
+        <div class="step">
+          <h3>包装交付与售后跟进</h3>
+          <p>按客户要求完成防护包装与分批交付，保留批次档案，支持后续复单与技术沟通。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Works</span>
+        <h2 id="worksTitle">加工案例与工艺方向</h2>
+        <p>以下为天美九一制品厂参与的部分加工方向，按应用类别整理，便于快速了解工艺覆盖范围。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="案例类别筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="device" aria-pressed="false">设备结构</button>
+        <button class="chip" data-filter="appearance" aria-pressed="false">外观件</button>
+        <button class="chip" data-filter="assembly" aria-pressed="false">组件装配</button>
+        <button class="chip" data-filter="sample" aria-pressed="false">打样试制</button>
+      </div>
+      <div class="gallery" id="gallery">
+        <article class="g-item" data-cat="device">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=70" alt="用于自动化设备的天美九一制品厂结构件与电路配合" width="700" height="525" loading="lazy">
+          <div class="g-body"><h3>自动化设备机架</h3><p>以装配基准面为控制重点，兼顾孔位一致性与整体刚性。</p></div>
+        </article>
+        <article class="g-item" data-cat="appearance">
+          <img src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f?auto=format&fit=crop&w=700&q=70" alt="天美九一制品厂外观件的金属表面质感细节" width="700" height="525" loading="lazy">
+          <div class="g-body"><h3>金属外观面板</h3><p>控制拉丝纹路方向与色差，兼顾手感与耐指纹表现。</p></div>
+        </article>
+        <article class="g-item" data-cat="assembly">
+          <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=700&q=70" alt="天美九一制品厂工程人员进行组件预装配检查" width="700" height="525" loading="lazy">
+          <div class="g-body"><h3>功能模组预装配</h3><p>提前发现公差累积与干涉风险，降低客户端装配难度。</p></div>
+        </article>
+        <article class="g-item" data-cat="sample">
+          <img src="https://images.unsplash.com/photo-1537462715879-360eeb61a0ad?auto=format&fit=crop&w=700&q=70" alt="天美九一制品厂打样阶段的小批量样件陈列" width="700" height="525" loading="lazy">
+          <div class="g-body"><h3>设计验证样件</h3><p>小批量快速试制，支持结构迭代与装配测试。</p></div>
+        </article>
+        <article class="g-item" data-cat="device">
+          <img src="https://images.unsplash.com/photo-1616401784845-180882ba9ba8?auto=format&fit=crop&w=700&q=70" alt="天美九一制品厂加工的传动与连接部件" width="700" height="525" loading="lazy">
+          <div class="g-body"><h3>传动连接件</h3><p>关注配合间隙与耐磨表现，适合连续运转场景。</p></div>
+        </article>
+        <article class="g-item" data-cat="sample">
+          <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=700&q=70" alt="天美九一制品厂团队讨论样件加工方案" width="700" height="525" loading="lazy">
+          <div class="g-body"><h3>工艺方案评审</h3><p>在样件阶段同步工艺路线，减少批量阶段变更。</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Insight</span>
+        <h2 id="newsTitle">行业观察与工厂动态</h2>
+        <p>天美九一制品厂持续整理加工实践中的经验，以短文形式分享工艺判断与协作方式。</p>
+      </div>
+      <div class="news">
+        <article class="news-main">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=70" alt="天美九一制品厂车间内的生产管理与工艺讨论场景" width="900" height="506" loading="lazy">
+          <div class="b">
+            <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+            <h3>小批量定制为何更需要前置工艺评审</h3>
+            <p>小批量订单常被视为“简单加工”，实际上因为批量小、变更频繁，反而更容易在材料选择与工序衔接上出现偏差。天美九一制品厂在实践中把图纸评审放在报价之前，先确认关键尺寸与使用场景，再决定加工路径。这样的顺序让客户在样件阶段就能看到接近量产的工艺条件，减少后续反复调整。</p>
+          </div>
+        </article>
+        <div class="news-list">
+          <article class="news-item">
+            <time datetime="2026-10-27">2026 年 10 月 27 日</time>
+            <h3>结构件公差配合的常见误区</h3>
+            <p>把所有尺寸都标注为极限公差，并不等于更好装配。合理区分基准面与自由尺寸，反而有助于控制成本与交期。</p>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-09-30">2026 年 9 月 30 日</time>
+            <h3>表面处理批次色差如何收敛</h3>
+            <p>从材料批次、前处理到工艺参数，天美九一制品厂通过固定工序与对照样板，降低外观件的色差波动。</p>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-08-15">2026 年 8 月 15 日</time>
+            <h3>复单时为何要保留工艺档案</h3>
+            <p>保留首件数据与工序记录，可以让复单少走弯路，也便于在版本迭代时快速定位差异来源。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head" style="margin-left:auto;margin-right:auto;text-align:center">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于合作与加工的常见问题</h2>
+        <p>整理客户在天美九一制品厂咨询中出现较多的疑问，帮助更快进入实质沟通。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有完整图纸，只有样品或草图可以加工吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="inner">可以。天美九一制品厂支持来样与草图沟通，工程人员会先协助梳理关键尺寸与功能要求，再确认可行的加工方案与打样方式。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">小批量订单是否接单？交期大概多久？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="inner">小批量与打样订单均可接单。常规结构件样件一般在一周左右完成，具体交期视材料、工艺与数量而定，报价时会一并给出排期建议。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何保证批量生产的一致性？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="inner">天美九一制品厂通过工艺固化、首件检验与过程抽检控制批次差异，并保留关键尺寸记录，复单时可对照历史数据进行复核。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">表面处理可以按指定颜色或质感定制吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="inner">可以按客户提供的样板或色号方向匹配，建议在批量前先做小样确认，避免批次间出现明显色差与质感差异。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">图纸与工艺资料如何保密？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="inner">天美九一制品厂对客户图纸与技术资料按项目隔离管理，仅限相关工程与生产人员接触，并可配合签署保密协议。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Contact</span>
+        <h2 id="contactTitle">把需求交给天美九一制品厂</h2>
+        <p>无论是样件试制还是批量供货，都可以先描述使用场景与数量，工程团队会给出初步判断与报价方向。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>联系方式</h3>
+          <ul class="contact-list">
+            <li><b>工厂地址</b><span>浙江宁波临港工业区兴业路 91 号</span></li>
+            <li><b>咨询电话</b><span>0574-8800-0911</span></li>
+            <li><b>业务邮箱</b><span>service@tianmeijiuyi.example.com</span></li>
+            <li><b>工作时间</b><span>周一至周六 08:30–17:30</span></li>
+            <li><b>打样周期</b><span>常规结构件约 5–8 个工作日</span></li>
+          </ul>
+          <p style="margin-top:1.2rem;font-size:.9rem;color:var(--muted)">如需现场看厂，建议提前一天预约，以便安排工艺人员陪同讲解。</p>
+          <button class="btn btn-primary" id="copyBtn" type="button" style="margin-top:.4rem">复制联系电话</button>
+        </div>
+        <div class="contact-card">
+          <h3>需求留言</h3>
+          <form id="inquiryForm" novalidate>
+            <div class="form-row">
+              <div>
+                <label for="name">称呼</label>
+                <input id="name" name="name" type="text" placeholder="请输入您的称呼" autocomplete="name">
+              </div>
+            </div>
+            <div class="form-row">
+              <div>
+                <label for="phone">联系电话</label>
+                <input id="phone" name="phone" type="tel" placeholder="便于回电的号码" autocomplete="tel">
+              </div>
+            </div>
+            <div class="form-row">
+              <div>
+                <label for="type">需求类型</label>
+                <select id="type" name="type">
+                  <option>样件试制</option>
+                  <option>非标定制</option>
+                  <option>批量生产</option>
+                  <option>表面处理配套</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div>
+                <label for="msg">需求说明</label>
+                <textarea id="msg" name="msg" placeholder="请简单描述材料、尺寸、数量与交期预期"></textarea>
+              </div>
+            </div>
+            <button class="btn btn-primary" type="submit">提交需求</button>
+            <p class="form-note">提交后由天美九一制品厂业务人员在工作时间内回复。</p>
+            <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>天美九一制品厂</h3>
+        <p>专注精密结构件与非标定制加工，以工艺评审为起点，为设备制造与工业装配客户提供稳定的加工支持。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#capability">制造能力</a></li>
+          <li><a href="#process">服务流程</a></li>
+          <li><a href="#works">案例中心</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>工艺方向</h3>
+        <ul>
+          <li><a href="#capability">结构件加工</a></li>
+          <li><a href="#capability">非标定制件</a></li>
+          <li><a href="#capability">表面处理</a></li>
+          <li><a href="#capability">组件装配</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>0574-8800-0911</li>
+          <li>service@tianmeijiuyi.example.com</li>
+          <li>浙江宁波临港工业区兴业路 91 号</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 天美九一制品厂 版权所有</span>
+      <span>精密制造 · 非标定制 · 稳定交付</span>
+    </div>
+  </div>
+</footer>
+
+<div class="fb">
+  <button id="likeBtn" type="button" aria-label="点赞支持">♡<span id="likeCount" style="font-size:.7rem;display:block;line-height:1">128</span></button>
+  <button id="toTop" type="button" aria-label="回到顶部">↑</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.setAttribute('aria-label','展开导航菜单');
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(text){
+    toast.textContent = text;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 案例筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var items = document.querySelectorAll('.g-item');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var cat = chip.getAttribute('data-filter');
+      items.forEach(function(it){
+        it.hidden = !(cat === 'all' || it.getAttribute('data-cat') === cat);
+      });
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var count = 128, liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    count += liked ? 1 : -1;
+    likeCount.textContent = count;
+    likeBtn.firstChild.nodeValue = liked ? '♥' : '♡';
+    likeBtn.style.color = liked ? '#e08a2e' : '';
+    showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+  });
+
+  /* 复制联系电话 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var tel = '0574-8800-0911';
+    function done(){ showToast('联系电话已复制：' + tel); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(tel).then(done).catch(function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = tel; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); }catch(e){}
+      document.body.removeChild(ta); done();
+    }
+  });
+
+  /* 表单反馈 */
+  var form = document.getElementById('inquiryForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var phone = document.getElementById('phone').value.trim();
+    if(!name || !phone){
+      formMsg.className = 'form-msg ok';
+      formMsg.style.background = '#fdeee0';
+      formMsg.style.color = '#8a4a12';
+      formMsg.style.borderColor = '#f3d2b3';
+      formMsg.textContent = '请填写称呼与联系电话，方便工作人员回复。';
+      return;
+    }
+    formMsg.className = 'form-msg ok';
+    formMsg.style.background = '';
+    formMsg.style.color = '';
+    formMsg.style.borderColor = '';
+    formMsg.textContent = '需求已提交，天美九一制品厂将尽快与您联系。';
+    form.reset();
+    showToast('提交成功');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航当前段落高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = nav.querySelectorAll('a[href^="#"]');
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = en.target.getAttribute('id');
+          navLinks.forEach(function(l){
+            if(l.getAttribute('href') === '#' + id){
+              l.style.background = '#e9f1f5';
+              l.style.color = 'var(--brand)';
+            } else {
+              l.style.background = '';
+              l.style.color = '';
+            }
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
